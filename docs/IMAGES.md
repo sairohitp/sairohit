@@ -1,4 +1,4 @@
-# Image list
+## Image list
 
 All project images live in `public/images/projects/`. To replace one, push a file with the **same name** in `.png`, `.jpg` or `.webp`. A PNG or JPG you add takes priority over the existing `.webp`, so you never need to delete anything or touch code. Sizes and aspect ratios are read automatically at build time.
 
@@ -18,7 +18,7 @@ Project keys used in file names:
 | Events' Booking Portal | `events` |
 | Blood Donation App (PULSE) | `pulse` |
 
-## 1. Optional, only you have these (they appear automatically once pushed)
+### 1. Optional, only you have these (they appear automatically once pushed)
 
 These sections stay hidden until the file exists. No code changes needed.
 
@@ -30,7 +30,7 @@ These sections stay hidden until the file exists. No code changes needed.
 
 Example: pushing `public/images/projects/pluto-prototype.mp4` adds a looping prototype video to the EV Car Rental App page.
 
-## 2. Recommended replacements (currently cropped from your live-site boards)
+### 2. Recommended replacements (currently cropped from your live-site boards)
 
 These work today but are crops of the composite boards. Clean Figma frame exports will be sharper. The `structure` views (blueprint outlines in each Layout section) regenerate automatically from these files on every build.
 
@@ -55,7 +55,7 @@ These work today but are crops of the composite boards. Clean Figma frame export
 | `events-a` | Highlights | Chapter header | About 3200 x 960 |
 | `events-b` | Layout (compare) | Filters + Upcoming events | About 3200 x 2150 |
 
-## Already done from your .fig files
+### Already done from your .fig files
 
 | Files | Source |
 | --- | --- |
@@ -63,7 +63,7 @@ These work today but are crops of the composite boards. Clean Figma frame export
 | `pulse-*` (cover, board, hero, row, a, b, c, d) | Screens from Blood Donation.fig |
 | `events-banner`, `events-certificate` | Designs from events.fig |
 
-## 3. Optional upgrades (already good, replace only if you want to)
+### 3. Optional upgrades (already good, replace only if you want to)
 
 | File | Where it appears | Current source | Suggested export |
 | --- | --- | --- | --- |
@@ -71,7 +71,7 @@ These work today but are crops of the composite boards. Clean Figma frame export
 | `<key>-board` | Final Designs (slow pan) | Original board, 2600 px wide | Same board at 4000 px wide JPG |
 | `<key>-hero` | Top of each case study | Mockup made from your real screens | Your own hero mockup, 3200 x 1840 |
 
-## 4. Generated, nothing needed from you
+### 4. Generated, nothing needed from you
 
 | Files | What they are |
 | --- | --- |

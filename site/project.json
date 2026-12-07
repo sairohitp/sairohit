@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/sairohit",
+  "branch": "claude/kind-feynman-toz7ue",
+  "title": "Sai Rohit Portfolio",
+  "description": "Personal portfolio site built with Astro: projects, experience and writing, with a dark theme.",
+  "accent": "#1971c2",
+  "app": null
+}

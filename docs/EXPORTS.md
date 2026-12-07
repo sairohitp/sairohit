@@ -1,10 +1,10 @@
-# Screens to export (optional)
+## Screens to export (optional)
 
 Not required: the site already shows every file through its decoded contents and the renders embedded in the files. Exports only make screens sharper. Drop any of these in and they appear automatically.
 
 Generated from the decoded catalogue of all 74 Figma files. The full list is also in `docs/exports.csv`, and every frame in every file is listed in `docs/figma-inventory.csv` (2,348 rows).
 
-## How to export
+### How to export
 
 | Frame type | Format | Scale | Notes |
 |---|---|---|---|
@@ -24,7 +24,7 @@ Rules that keep this simple:
 4. Turn off "Include ID" in the Figma export panel and keep the frame clipped. Remove any personal details (phone numbers, emails, addresses) before exporting.
 5. Priority: P1 first (final screens and posts). P2 adds wireframes, drafts and templates to the process sections. P3 needs a privacy check first.
 
-## Summary by file
+### Summary by file
 
 | Figma file | Destination | P1 | P2 | P3 | Save as |
 |---|---|---|---|---|---|
@@ -104,21 +104,21 @@ Total: 361 frames (308 P1, 49 P2, 4 P3).
 
 Excluded on purpose: profile screens with personal data (Placerr and PULSE), frames named Screenshot, components, archives, references, playgrounds and legacy pages.
 
-## Full list
+### Full list
 
-### 6k story.fig
+#### 6k story.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Final | Instagram story 8.1 | 1080 x 1920 | JPG 90% | 1x | `visual/6k-story.jpg` |
 
-### About Node.fig
+#### About Node.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | 1 | 1080 x 1080 | JPG 90% | 1x | `visual/about-node.jpg` |
 
-### App.fig
+#### App.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -139,7 +139,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P2 | wireframe | Pair a New Pluto | 393 x 852 | PNG | 2x | `projects/pluto-screen-pair-a-new-pluto.png` |
 | P2 | wireframe | See requests | 393 x 852 | PNG | 2x | `projects/pluto-screen-see-requests.png` |
 
-### Banners.fig
+#### Banners.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -147,14 +147,14 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Final | Event Banner | 2560 x 650 | JPG 90% | 1x | `visual/banners-2.jpg` |
 | P1 | Final | Logo | 1080 x 1080 | JPG 90% | 1x | `visual/banners-3.jpg` |
 
-### Blood donation app.fig
+#### Blood donation app.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Page 1 | Hospitals | 598 x 1344 | PNG | 2x | `projects/pulse-screen-hospitals.png` |
 | P1 | Page 1 | Home / Donate | 598 x 1344 | PNG | 2x | `projects/pulse-screen-home-donate.png` |
 
-### Blood Donation.fig
+#### Blood Donation.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -174,31 +174,31 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | High Fidelity | Donors / Donation Centers List | 598 x 1344 | PNG | 2x | `projects/pulse-screen-donors-donation-centers-list.png` |
 | P1 | High Fidelity | Schedule Request | 598 x 1344 | PNG | 2x | `projects/pulse-screen-schedule-request.png` |
 
-### Certificates.fig
+#### Certificates.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Final | Final | 1920 x 1080 | JPG 90% | 1x | `visual/certificates.jpg` |
 
-### Certificates2.fig
+#### Certificates2.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | Final | 1920 x 1080 | JPG 90% | 1x | `visual/certificates2.jpg` |
 
-### Chandrayaan 3.fig
+#### Chandrayaan 3.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | Final | 1080 x 1920 | JPG 90% | 1x | `visual/chandrayaan-3.jpg` |
 
-### Christmas 2023.fig
+#### Christmas 2023.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | 1 | 1080 x 1920 | JPG 90% | 1x | `visual/christmas-2023.jpg` |
 
-### Cloud Study Jam.fig
+#### Cloud Study Jam.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -215,7 +215,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P2 | Certificates | Certificate | 1920 x 1080 | JPG 90% | 1x | `visual/cloud-study-jam-11.jpg` |
 | P2 | Certificates | Certificate | 1920 x 1080 | JPG 90% | 1x | `visual/cloud-study-jam-12.jpg` |
 
-### Customer Relationship Management.fig
+#### Customer Relationship Management.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -228,31 +228,31 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P2 | Wireframe | Home | 1680 x 1200 | JPG 90% | 1x | `projects/crm-screen-home.jpg` |
 | P2 | Wireframe | Authentication | 1680 x 1200 | JPG 90% | 1x | `projects/crm-screen-authentication.jpg` |
 
-### Dhanteras 2023.fig
+#### Dhanteras 2023.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | 1 | 1080 x 1920 | JPG 90% | 1x | `visual/dhanteras-2023.jpg` |
 
-### Diwali 2022.fig
+#### Diwali 2022.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Page 1 | Frame 1 | 1080 x 1920 | JPG 90% | 1x | `visual/diwali-2022.jpg` |
 
-### Diwali 2023.fig
+#### Diwali 2023.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | 1 | 1080 x 1920 | JPG 90% | 1x | `visual/diwali-2023.jpg` |
 
-### Dussehra 2023.fig
+#### Dussehra 2023.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | Final | 1080 x 1920 | JPG 90% | 1x | `visual/dussehra-2023.jpg` |
 
-### E Commerce Platform.fig
+#### E Commerce Platform.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -264,13 +264,13 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P2 | Wireframe | Authentication – OTP | 1920 x 1080 | JPG 90% | 1x | `projects/ecommerce-screen-authentication-otp.jpg` |
 | P2 | Wireframe | Authentication – Login | 1920 x 1080 | JPG 90% | 1x | `projects/ecommerce-screen-authentication-login.jpg` |
 
-### Eid.fig
+#### Eid.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | Eid | 1080 x 1920 | JPG 90% | 1x | `visual/eid.jpg` |
 
-### Email Headers (2023).fig
+#### Email Headers (2023).fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -281,7 +281,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Page 1 | A4 - 1 | 595 x 842 | JPG 90% | 2x | `visual/email-headers-2023-5.jpg` |
 | P1 | Page 1 | Group 16 | 1244 x 388 | PNG | 2x | `visual/email-headers-2023-6.png` |
 
-### Events Portal.fig
+#### Events Portal.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -308,7 +308,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Page 1 | Events (Card) (Mobile) | 390 x 2239 | PNG | 2x | `projects/events-screen-events-card-mobile.png` |
 | P1 | Page 1 | Dashboard (Mobile) | 390 x 2153 | PNG | 2x | `projects/events-screen-dashboard-mobile.png` |
 
-### Events' Booking Portal.fig
+#### Events' Booking Portal.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -326,38 +326,38 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P2 | Wireframe | Flow Plan | 1863 x 1388 | JPG 90% | 1x | `projects/events-screen-flow-plan.jpg` |
 | P2 | Wireframe | Contact | 1680 x 1154 | JPG 90% | 1x | `projects/events-screen-contact.jpg` |
 
-### events.fig
+#### events.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | Sign-in | 1680 x 1000 | JPG 90% | 1x | `projects/events-screen-sign-in.jpg` |
 
-### Franchise News Co..fig
+#### Franchise News Co..fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Page 1 | Home | 1920 x 4159 | JPG 85% | 1x | `projects/franchise-screen-home.jpg` |
 | P1 | Page 1 | Article | 1920 x 5171 | JPG 85% | 1x | `projects/franchise-screen-article.jpg` |
 
-### Freshers Highlights.fig
+#### Freshers Highlights.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | 1 | 1080 x 1920 | JPG 90% | 1x | `visual/freshers-highlights.jpg` |
 
-### Gandhi Jayanti 2023.fig
+#### Gandhi Jayanti 2023.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | 1 | 1080 x 1920 | JPG 90% | 1x | `visual/gandhi-jayanti-2023.jpg` |
 
-### Ganesh Chaturthi 2023.fig
+#### Ganesh Chaturthi 2023.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | 1 | 1080 x 1920 | JPG 90% | 1x | `visual/ganesh-chaturthi-2023.jpg` |
 
-### GDSCSRM.fig
+#### GDSCSRM.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -376,32 +376,32 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Page 1 | Teams Page | 1680 x 2727 | JPG 85% | 1x | `projects/gdsc-screen-teams-page.jpg` |
 | P1 | Page 1 | Teams Page (Detailed) | 1680 x 1366 | JPG 90% | 1x | `projects/gdsc-screen-teams-page-detailed.jpg` |
 
-### Grid.fig
+#### Grid.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | Frame 1 | 2450 x 5750 | JPG 85% | 1x | `visual/grid.jpg` |
 
-### Hacktoberfest.fig
+#### Hacktoberfest.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | 1 | 1080 x 1080 | JPG 90% | 1x | `visual/hacktoberfest.jpg` |
 | P2 | Banner | event-banner | 2560 x 650 | JPG 90% | 1x | `visual/hacktoberfest-2.jpg` |
 
-### Holi 2024.fig
+#### Holi 2024.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Final | Final | 1080 x 1920 | JPG 90% | 1x | `visual/holi-2024.jpg` |
 
-### Independence Day 2023.fig
+#### Independence Day 2023.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | Final | 1080 x 1920 | JPG 90% | 1x | `visual/independence-day-2023.jpg` |
 
-### Intro Post.fig
+#### Intro Post.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -409,13 +409,13 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Final | Instagram post - 7 | 1080 x 1080 | JPG 90% | 1x | `visual/intro-post-2.jpg` |
 | P1 | Final | Instagram post - 8 | 1080 x 1080 | JPG 90% | 1x | `visual/intro-post-3.jpg` |
 
-### Introduction.fig
+#### Introduction.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | Frame 1 | 4620 x 1080 | JPG 90% | 1x | `visual/introduction.jpg` |
 
-### Invoice.fig
+#### Invoice.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -424,13 +424,13 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P3 | Page 1 | Kickdrum | 595 x 842 | JPG 90% | 2x | `visual/invoice-3.jpg` (Review for private details first) |
 | P3 | Page 1 | Uvisoft | 595 x 842 | JPG 90% | 2x | `visual/invoice-4.jpg` (Review for private details first) |
 
-### Janmashtami 2024.fig
+#### Janmashtami 2024.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | Main | 1080 x 1920 | JPG 90% | 1x | `visual/janmashtami-2024.jpg` |
 
-### Learning Management System.fig
+#### Learning Management System.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -440,7 +440,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | High Fidelity | Login | 1920 x 1100 | JPG 90% | 1x | `projects/learning-screen-login.jpg` |
 | P1 | High Fidelity | Login (Error) | 1920 x 1100 | JPG 90% | 1x | `projects/learning-screen-login-error.jpg` |
 
-### Learning Platform.fig
+#### Learning Platform.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -469,7 +469,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Admin | Support incoming mail | 1920 x 968 | JPG 90% | 1x | `projects/learning-screen-support-incoming-mail.jpg` |
 | P1 | Admin | User registered successfully | 1920 x 1167 | JPG 90% | 1x | `projects/learning-screen-user-registered-successfully.jpg` |
 
-### Library Management System.fig
+#### Library Management System.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -498,7 +498,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | High Fidelity | Explore | 393 x 852 | PNG | 2x | `projects/library-screen-explore.png` |
 | P1 | High Fidelity | Book (Returned) | 393 x 852 | PNG | 2x | `projects/library-screen-book-returned.png` |
 
-### LinkedIn Post2.fig
+#### LinkedIn Post2.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -510,7 +510,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Main | 1 | 1080 x 1080 | JPG 90% | 1x | `visual/linkedin-post2-6.jpg` |
 | P1 | Main | 7 | 1080 x 1080 | JPG 90% | 1x | `visual/linkedin-post2-7.jpg` |
 
-### Linkedin.fig
+#### Linkedin.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -524,20 +524,20 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P2 | Page 2 | 2 | 1080 x 1080 | JPG 90% | 1x | `visual/linkedin-8.jpg` |
 | P2 | Page 2 | 3 | 1080 x 1080 | JPG 90% | 1x | `visual/linkedin-9.jpg` |
 
-### Lohri 24.fig
+#### Lohri 24.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | Lohri | 1080 x 1920 | JPG 90% | 1x | `visual/lohri-24.jpg` |
 
-### Main Post.fig
+#### Main Post.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Final | new-1 | 1080 x 1080 | JPG 90% | 1x | `visual/main-post.jpg` |
 | P1 | Final | new-2 | 1080 x 1080 | JPG 90% | 1x | `visual/main-post-2.jpg` |
 
-### Music Streaming App.fig
+#### Music Streaming App.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -546,19 +546,19 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | High Fidelity | Player | 393 x 852 | PNG | 2x | `projects/music-screen-player.png` |
 | P1 | High Fidelity | My Library | 393 x 852 | PNG | 2x | `projects/music-screen-my-library.png` |
 
-### New year 2025.fig
+#### New year 2025.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Final | Instagram story - 18 | 1080 x 1920 | JPG 90% | 1x | `visual/new-year-2025.jpg` |
 
-### New Year's 2024.fig
+#### New Year's 2024.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | 1 | 1080 x 1920 | JPG 90% | 1x | `visual/new-year-s-2024.jpg` |
 
-### Online Streaming Platform.fig
+#### Online Streaming Platform.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -570,7 +570,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Design | TV Show | 1680 x 9086 | JPG 85% | 1x | `projects/streaming-screen-tv-show.jpg` |
 | P1 | Design | Previews | 609 x 1449 | PNG | 2x | `projects/streaming-screen-previews.png` |
 
-### Placement Management System.fig
+#### Placement Management System.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -583,7 +583,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | High Fidelity | Company | 332 x 924 | PNG | 2x | `projects/placement-screen-company.png` |
 | P1 | Socials | Instagram post - 1 | 1080 x 1080 | JPG 90% | 1x | `projects/placement-screen-instagram-post-1.jpg` |
 
-### Pongal'24.fig
+#### Pongal'24.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -597,7 +597,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Page 1 | Instagram story - 4 | 1080 x 1920 | JPG 90% | 1x | `visual/pongal-24-8.jpg` |
 | P1 | Page 1 | Instagram story - 6 | 1080 x 1920 | JPG 90% | 1x | `visual/pongal-24-9.jpg` |
 
-### Post.fig
+#### Post.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -605,7 +605,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Final | Instagram story - 7 | 1080 x 1920 | JPG 90% | 1x | `visual/post-2.jpg` |
 | P1 | Final | front | 1080 x 1320 | JPG 90% | 1x | `visual/post-3.jpg` |
 
-### Post2.fig
+#### Post2.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -616,7 +616,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Main | Core P2 | 1080 x 1080 | JPG 90% | 1x | `visual/post2-5.jpg` |
 | P1 | Main | Core P1 | 1080 x 1080 | JPG 90% | 1x | `visual/post2-6.jpg` |
 
-### Poster design.fig
+#### Poster design.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -627,19 +627,19 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Page 1 | Frame 3 | 1080 x 1080 | JPG 90% | 1x | `visual/poster-design-5.jpg` |
 | P1 | Page 1 | Frame 2 | 1080 x 1080 | JPG 90% | 1x | `visual/poster-design-6.jpg` |
 
-### Posters.fig
+#### Posters.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Final | Final | 1190 x 842 | JPG 90% | 2x | `visual/posters.jpg` |
 
-### Raksha Bandhan 2023.fig
+#### Raksha Bandhan 2023.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | Final | 1080 x 1920 | JPG 90% | 1x | `visual/raksha-bandhan-2023.jpg` |
 
-### Recycle Management System.fig
+#### Recycle Management System.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -668,20 +668,20 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P2 | Wireframe | iPhone 14 - 6 | 390 x 844 | PNG | 2x | `projects/recycle-screen-iphone-14-6.png` |
 | P2 | Wireframe | iPhone 14 - 7 | 390 x 844 | PNG | 2x | `projects/recycle-screen-iphone-14-7.png` |
 
-### Reel Cover.fig
+#### Reel Cover.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Page 1 | 1 | 1080 x 1920 | JPG 90% | 1x | `visual/reel-cover.jpg` |
 
-### Regional Bootcamp Selection Story.fig
+#### Regional Bootcamp Selection Story.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Page 1 | 2 | 1080 x 1920 | JPG 90% | 1x | `visual/regional-bootcamp-selection-story.jpg` |
 | P1 | Page 1 | 3 | 1080 x 1920 | JPG 90% | 1x | `visual/regional-bootcamp-selection-story-2.jpg` |
 
-### Registration Portal.fig
+#### Registration Portal.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -690,7 +690,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Final | mobile view-1 | 430 x 1711 | PNG | 2x | `projects/registration-screen-mobile-view-1.png` |
 | P1 | Final | Desktop view - 2 | 1920 x 1080 | JPG 90% | 1x | `projects/registration-screen-desktop-view-2.jpg` |
 
-### Registration Portal2.fig
+#### Registration Portal2.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -710,13 +710,13 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Admin App | Walk in - 2 | 428 x 926 | PNG | 2x | `projects/registration-screen-walk-in-2.png` |
 | P1 | Email | iPad mini 8.3 - 1 | 630 x 696 | PNG | 2x | `projects/registration-screen-ipad-mini-8-3-1.png` |
 
-### Republic Day 2024.fig
+#### Republic Day 2024.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | Frame 3 | 1080 x 1920 | JPG 90% | 1x | `visual/republic-day-2024.jpg` |
 
-### Results.fig
+#### Results.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -725,7 +725,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Page 1 | 3 | 1080 x 1080 | JPG 90% | 1x | `visual/results-3.jpg` |
 | P1 | Page 1 | 2 | 1080 x 1080 | JPG 90% | 1x | `visual/results-4.jpg` |
 
-### Results2.fig
+#### Results2.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -734,7 +734,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Main | 2 | 1080 x 1080 | JPG 90% | 1x | `visual/results2-3.jpg` |
 | P1 | Main | 1 | 1080 x 1080 | JPG 90% | 1x | `visual/results2-4.jpg` |
 
-### Reveal Post.fig
+#### Reveal Post.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -743,7 +743,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P2 | C2C Poster | Tabloid - 2 | 792 x 1224 | JPG 90% | 2x | `visual/reveal-post-3.jpg` |
 | P2 | C2C Poster | Tabloid - 3 | 792 x 1224 | JPG 90% | 2x | `visual/reveal-post-4.jpg` |
 
-### Rewards and Benefits.fig
+#### Rewards and Benefits.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -751,14 +751,14 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Main | 1 | 1080 x 1080 | JPG 90% | 1x | `visual/rewards-and-benefits-2.jpg` |
 | P1 | Main | 2 | 1080 x 1080 | JPG 90% | 1x | `visual/rewards-and-benefits-3.jpg` |
 
-### RSVP.fig
+#### RSVP.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | 1 | 792 x 1408 | JPG 90% | 2x | `visual/rsvp.jpg` |
 | P1 | Main | 2 | 792 x 1224 | JPG 90% | 2x | `visual/rsvp-2.jpg` |
 
-### Social Media.fig
+#### Social Media.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -775,13 +775,13 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Page 1 | 4 | 1080 x 1080 | JPG 90% | 1x | `visual/social-media-11.jpg` |
 | P1 | Page 1 | 29 | 1080 x 1080 | JPG 90% | 1x | `visual/social-media-12.jpg` |
 
-### Speaker Post.fig
+#### Speaker Post.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | 1 | 1080 x 1080 | JPG 90% | 1x | `visual/speaker-post.jpg` |
 
-### Sponsor Post.fig
+#### Sponsor Post.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -792,13 +792,13 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Final | 5 | 1080 x 1080 | JPG 90% | 1x | `visual/sponsor-post-5.jpg` |
 | P1 | Final | 4 | 1080 x 1080 | JPG 90% | 1x | `visual/sponsor-post-6.jpg` |
 
-### Sponsor.fig
+#### Sponsor.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
 | P1 | Main | 1 | 1080 x 1080 | JPG 90% | 1x | `visual/sponsor.jpg` |
 
-### Stories.fig
+#### Stories.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -807,7 +807,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P2 | Template | FAQ | 1080 x 1920 | JPG 90% | 1x | `visual/stories.jpg` |
 | P2 | Template | Notice | 1080 x 1920 | JPG 90% | 1x | `visual/stories-2.jpg` |
 
-### Timeline.fig
+#### Timeline.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|
@@ -816,7 +816,7 @@ Excluded on purpose: profile screens with personal data (Placerr and PULSE), fra
 | P1 | Main | 3 | 1080 x 1080 | JPG 90% | 1x | `visual/timeline-3.jpg` |
 | P1 | Main | 4 | 1080 x 1080 | JPG 90% | 1x | `visual/timeline-4.jpg` |
 
-### Website2.fig
+#### Website2.fig
 
 | Priority | Page | Frame | Size (px) | Format | Scale | Save as |
 |---|---|---|---|---|---|---|

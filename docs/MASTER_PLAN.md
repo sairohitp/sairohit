@@ -1,8 +1,8 @@
-# Master plan
+## Master plan
 
 How the 74 Figma files map onto the site, the framework that keeps it organised, and what comes next.
 
-## 1. The information architecture
+### 1. The information architecture
 
 | Layer | Route | Source | What it holds |
 |---|---|---|---|
@@ -19,7 +19,7 @@ How the 74 Figma files map onto the site, the framework that keeps it organised,
 
 Cross-references: every case study ends with related posts and the next project; event projects link to their visual campaigns; About links to the Events case study and the Visual page; posts link back to the case studies they discuss.
 
-## 2. The case study framework
+### 2. The case study framework
 
 Every case study is built from the same sections, so they read consistently and gaps are visible at a glance.
 
@@ -35,7 +35,7 @@ Every case study is built from the same sections, so they read consistently and 
 
 Project-specific sections sit between Design and Deliver: `solution-challenge` (Recycle, with UN SDG tiles), `website` (Pluto), `ai` (Placerr).
 
-### Naming conventions (drop-in assets)
+#### Naming conventions (drop-in assets)
 
 | File in `public/images/` | Effect |
 |---|---|
@@ -49,7 +49,7 @@ Project-specific sections sit between Design and Deliver: `solution-challenge` (
 
 Project keys: `learning`, `library`, `recycle`, `pluto`, `placement`, `crm`, `streaming`, `events`, `pulse`, `music`, `registration`, `gdsc`, plus `ecommerce` and `franchise` for the explorations.
 
-### Every file, represented
+#### Every file, represented
 
 All 74 files were decoded layer by layer (712,572 layers, 30,737 text layers, 2,852 frames, 1,700 prototype links, 205 canvas notes). The result lives in `src/data/figma-files.json` and appears on the site as:
 
@@ -57,7 +57,7 @@ All 74 files were decoded layer by layer (712,572 layers, 30,737 text layers, 2,
 - **Inside the file** in each Visual page tile's popup.
 - **Rendered screens**: frames whose full render is embedded in the file were extracted into each project's gallery (including the Placerr and PULSE profile screens). References, moodboards, drafts and other members' versions were left out on purpose.
 
-## 3. Inventory of all 74 files
+### 3. Inventory of all 74 files
 
 22 product files feed 12 case studies and 2 explorations; 52 visual design files feed 7 campaigns. Every frame of every file is listed in `docs/figma-inventory.csv`.
 
@@ -138,14 +138,14 @@ All 74 files were decoded layer by layer (712,572 layers, 30,737 text layers, 2,
 | Website.fig | Product case study | 1 | 1 | /projects/gdsc-srm-web-and-brand/ |
 | Website2.fig | Product case study | 1 | 2 | /projects/ev-car-rental-app/ |
 
-## 4. What was integrated
+### 4. What was integrated
 
 - 12 case studies, including three new ones from the files: Music Streaming App, Event Registration and GDSC SRM Web and Brand.
 - Real screens harvested from the files: Learning dashboard, courses, submissions, history and leaderboard; Placerr tracker, companies and AI assistant; Pluto vehicle renders and specs; Myshelf librarian, events and book screens; Recycle Solution Challenge with SDG goals; streaming title page; registration flows; GDSC brand guide.
 - Visual page with 7 campaigns (Design and Develop, Code with Node, Solution Challenge, Cloud Study Jam, Hacktoberfest, Community, Festivals), with team pieces labelled.
 - FAQs on every case study and on About, tech stacks, flows, structure views, related posts and visual links.
 
-## 5. SEO and AI crawlability
+### 5. SEO and AI crawlability
 
 | Layer | What is in place |
 |---|---|
@@ -158,13 +158,13 @@ All 74 files were decoded layer by layer (712,572 layers, 30,737 text layers, 2,
 
 Important: crawlers read `robots.txt` and `llms.txt` only at the host root, `https://sairohitp.github.io/`. A project site at `/sairohit/` cannot serve them there. See `docs/SEO.md` for the two-minute fix.
 
-## 6. Mobile, accessibility and preferences
+### 6. Mobile, accessibility and preferences
 
 - Every page is checked at 390, 768 and 1440 px, in dark and light themes: no sideways scroll, no script errors, no failed requests.
 - Sticky navigation condenses into a card on scroll, hides while reading and returns on scroll up; on phones the links move into a sheet.
 - Preferences: theme (system, dark, light), motion, text size, contrast, underlined links, reading spacing, region (date and number formats), currency (rupee figures converted at the Xe mid-market reference of 6 Nov 2026, marked approximate) and language (opens Google Translate; the site itself is written in English).
 
-## 7. Phases
+### 7. Phases
 
 | Phase | Scope | Owner | Status |
 |---|---|---|---|
@@ -174,7 +174,7 @@ Important: crawlers read `robots.txt` and `llms.txt` only at the host root, `htt
 | 4 | Every file represented, colleagues, sitemap, status pages, SEO, preferences, sticky nav | Claude | Done |
 | 5 | "View in Figma" links set to "Anyone with the link can view", OG cards for the 3 new projects, root robots.txt, Search Console | Sai | Waiting |
 
-## 8. Open questions
+### 8. Open questions
 
 1. Library (Myshelf): the files show an iOS app built in SwiftUI, while the resume calls it "Enterprise Web". Which is right for the card?
 2. Visual design: which pieces are yours alone and which are the Creatives team's? Five files carry other names and are labelled "With the team".
